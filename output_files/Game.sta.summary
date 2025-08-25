@@ -1,0 +1,309 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'menu:x0|counter:u0|omove'
+Slack : -7.883
+TNS   : -457.749
+
+Type  : Slow 1100mV 85C Model Setup 'menu:x0|current_state.game0'
+Slack : -6.429
+TNS   : -43.564
+
+Type  : Slow 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -4.388
+TNS   : -272.969
+
+Type  : Slow 1100mV 85C Model Setup 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : -2.782
+TNS   : -7018.354
+
+Type  : Slow 1100mV 85C Model Setup 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : -2.403
+TNS   : -135.564
+
+Type  : Slow 1100mV 85C Model Setup 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 33.362
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'CLOCK_50'
+Slack : -0.095
+TNS   : -0.095
+
+Type  : Slow 1100mV 85C Model Hold 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : 0.153
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.368
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : 0.391
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'menu:x0|counter:u0|omove'
+Slack : 0.413
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'menu:x0|current_state.game0'
+Slack : 4.024
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : -2.174
+TNS   : -11954.208
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : -0.394
+TNS   : -38.806
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'menu:x0|counter:u0|omove'
+Slack : -0.394
+TNS   : -33.816
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'menu:x0|current_state.game0'
+Slack : 0.435
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'VGA|mypll|altpll_component|auto_generated|generic_pll1~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.666
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 8.827
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 18.779
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'menu:x0|counter:u0|omove'
+Slack : -7.880
+TNS   : -459.339
+
+Type  : Slow 1100mV 0C Model Setup 'menu:x0|current_state.game0'
+Slack : -6.559
+TNS   : -44.347
+
+Type  : Slow 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -3.974
+TNS   : -232.763
+
+Type  : Slow 1100mV 0C Model Setup 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : -2.646
+TNS   : -6596.181
+
+Type  : Slow 1100mV 0C Model Setup 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : -2.368
+TNS   : -128.327
+
+Type  : Slow 1100mV 0C Model Setup 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 33.463
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'CLOCK_50'
+Slack : -0.510
+TNS   : -8.328
+
+Type  : Slow 1100mV 0C Model Hold 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : 0.113
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.356
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : 0.382
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'menu:x0|counter:u0|omove'
+Slack : 0.433
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'menu:x0|current_state.game0'
+Slack : 4.082
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : -2.174
+TNS   : -11962.595
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : -0.394
+TNS   : -38.126
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'menu:x0|counter:u0|omove'
+Slack : -0.394
+TNS   : -33.104
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'menu:x0|current_state.game0'
+Slack : 0.385
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'VGA|mypll|altpll_component|auto_generated|generic_pll1~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.666
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 8.792
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 18.758
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'menu:x0|counter:u0|omove'
+Slack : -4.455
+TNS   : -255.136
+
+Type  : Fast 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -3.458
+TNS   : -201.871
+
+Type  : Fast 1100mV 85C Model Setup 'menu:x0|current_state.game0'
+Slack : -3.358
+TNS   : -22.694
+
+Type  : Fast 1100mV 85C Model Setup 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : -1.679
+TNS   : -3873.027
+
+Type  : Fast 1100mV 85C Model Setup 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : -1.242
+TNS   : -60.507
+
+Type  : Fast 1100mV 85C Model Setup 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 35.830
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : 0.013
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : 0.146
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'menu:x0|counter:u0|omove'
+Slack : 0.148
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.153
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.211
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'menu:x0|current_state.game0'
+Slack : 2.410
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : -2.174
+TNS   : -11910.896
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : 0.025
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'menu:x0|counter:u0|omove'
+Slack : 0.036
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'menu:x0|current_state.game0'
+Slack : 0.421
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'VGA|mypll|altpll_component|auto_generated|generic_pll1~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.666
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 8.815
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 18.892
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'menu:x0|counter:u0|omove'
+Slack : -4.172
+TNS   : -239.531
+
+Type  : Fast 1100mV 0C Model Setup 'menu:x0|current_state.game0'
+Slack : -3.255
+TNS   : -21.976
+
+Type  : Fast 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -2.727
+TNS   : -148.123
+
+Type  : Fast 1100mV 0C Model Setup 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : -1.403
+TNS   : -3174.715
+
+Type  : Fast 1100mV 0C Model Setup 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : -1.041
+TNS   : -51.044
+
+Type  : Fast 1100mV 0C Model Setup 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 36.245
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'CLOCK_50'
+Slack : -0.246
+TNS   : -5.433
+
+Type  : Fast 1100mV 0C Model Hold 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : 0.025
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : 0.125
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'menu:x0|counter:u0|omove'
+Slack : 0.139
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.193
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'menu:x0|current_state.game0'
+Slack : 2.390
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'Keyboard_Audio:x10|FrequencyConvert:u1|oClock_6k_reg'
+Slack : -2.174
+TNS   : -11892.144
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'Keyboard_Audio:x10|avconf:avc|mI2C_CTRL_CLK'
+Slack : 0.057
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'menu:x0|counter:u0|omove'
+Slack : 0.064
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'menu:x0|current_state.game0'
+Slack : 0.445
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'VGA|mypll|altpll_component|auto_generated|generic_pll1~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.666
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 8.811
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'VGA|mypll|altpll_component|auto_generated|generic_pll1~PLL_OUTPUT_COUNTER|divclk'
+Slack : 18.888
+TNS   : 0.000
+
+------------------------------------------------------------

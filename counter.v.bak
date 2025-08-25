@@ -1,0 +1,26 @@
+module counter (iclock, ireset, move);
+
+    input iclock; // clock
+    input ireset; // reset
+    output reg move;
+
+    reg [7:0] counter;
+
+    always @(posedge iclock)
+    begin
+        if (ireset || counter == 8'b10000000)
+        begin
+            counter <= 8'b00000000;
+            move <= 1;
+        end
+        else
+        begin
+            counter <= count + 1;
+            move <= 0;
+        end
+    end
+
+
+
+
+endmodule

@@ -1,0 +1,166 @@
+module menu(iclock, ireset, // add keyboard input here
+            oX, oY, oColour, oPlot);
+
+    input iclock; // clock
+    input ireset; // reset
+
+    output wire [7:0] oX;         // VGA pixel coordinates
+    output wire [6:0] oY;
+    output wire [2:0] oColour;     // VGA pixel colour (0-7)
+    output wire oPlot;       // Pixel draw enable
+
+    reg wire gameon, gameselect, gameover;
+
+    localparam menustart = 1'd0
+               menugame0 = 1'd1,
+               menugame1 = 1'd2,
+               menugame0_game1 = 1'd3,
+               menugame1_game0 = 1'd4,
+               game0 = 1'd5,
+               game1 = 1'd6,
+               game0enter = 1'd7,
+               game0exit = 1'd8,
+               game1enter = 1'd9,
+               game1exit = 1'd10;
+
+    always@(*)
+    begin: 
+        gameon = 0;
+        gameselect = 0;
+        case (current_state)
+
+            menustart: begin
+                if () // enter
+                next_state = menugame0;
+                else
+                next_state = menustart;
+            end
+
+            menugame0: begin
+                if () // right
+                next_state = menugame0_game1;
+                else if() // enter
+                next_state = game0enter;
+                else
+                next_state = menugame0;
+            end
+
+            menugame1: begin
+                if () // left
+                next_state = menugame1_game0;
+                else if() // enter
+                next_state = game1enter;
+                else
+                next_state = menugame1;
+            end
+
+            menugame0_game1: begin
+                if () // release right
+                next_state = menugame1;
+                else
+                next_state = menugame0_game1;
+            end
+
+            menugame1_game0: begin
+                if () // release left
+                next_state = menugame0;
+                else
+                next_state = menugame1_game0;
+            end
+
+            game0: begin
+                if () // escape
+                begin
+                next_state = game0exit;
+                gameon = 1;
+                end
+                else
+                begin
+                next_state = game0;
+                gameon = 1;
+                end
+            end
+
+            game1: begin
+                if () // escape
+                begin
+                next_state = game1exit;
+                gameon = 1;
+                gameselect = 1;
+                end
+                else
+                begin
+                next_state = game1;
+                gameon = 1;
+                gameselect = 1;
+                end
+            end
+
+            game0enter: begin
+                if () // release enter
+                begin
+                next_state = game0;
+                gameon = 1;
+                end
+                else
+                next_state = game0enter;
+            end
+
+            game0exit: begin
+                if () // release escape
+                next_state = menustart;
+                else
+                begin
+                next_state = game0exit;
+                gameon = 1;
+                end
+            end
+
+            game1enter: begin
+                if () // release enter
+                begin
+                next_state = game1;
+                gameon = 1;
+                gameselect = 1;
+                end
+                else
+                next_state = game1enter;
+            end
+
+            game1exit: begin
+                if () // release enter
+                next_state = menustart;
+                else
+                begin
+                next_state = game1exit;
+                gameon = 1;
+                gameselect = 1;
+                end
+            end
+
+            default: next_state = menustart;
+
+        endcase
+    end
+
+    always@(posedge iclock)
+    begin
+        if(ireset) 
+            current_state <= menustart;
+        else
+            current_state <= next_state;
+    end
+
+    always@(posedge gameover)
+    begin
+        current_state <= menustart;
+    end
+
+
+
+
+
+
+
+
+endmodule

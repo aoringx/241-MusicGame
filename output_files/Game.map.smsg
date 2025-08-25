@@ -1,0 +1,3 @@
+Info (10281): Verilog HDL Declaration information at keyboard.v(4): object "keyPressed" differs only in case from object "KEYPRESSED" in the same scope File: C:/Users/13528/Documents/ece241/FInal Version/Project/audio and keyboard/keyboard.v Line: 4
+Warning (10268): Verilog HDL information at generator.v(55): always construct contains both blocking and non-blocking assignments File: C:/Users/13528/Documents/ece241/FInal Version/Project/generator.v Line: 55
+Warning (10268): Verilog HDL information at menu.v(67): always construct contains both blocking and non-blocking assignments File: C:/Users/13528/Documents/ece241/FInal Version/Project/menu.v Line: 67

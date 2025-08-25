@@ -1,0 +1,23 @@
+
+State Machine - |menu|current_state
+Name current_state.game1exit current_state.game1enter current_state.game0exit current_state.game0enter current_state.game1 current_state.game0 current_state.menugame1_game0 current_state.menugame0_game1 current_state.menugame1 current_state.menugame0 
+current_state.menugame0 0 0 0 0 0 0 0 0 0 0 
+current_state.menugame1 0 0 0 0 0 0 0 0 1 1 
+current_state.menugame0_game1 0 0 0 0 0 0 0 1 0 1 
+current_state.menugame1_game0 0 0 0 0 0 0 1 0 0 1 
+current_state.game0 0 0 0 0 0 1 0 0 0 1 
+current_state.game1 0 0 0 0 1 0 0 0 0 1 
+current_state.game0enter 0 0 0 1 0 0 0 0 0 1 
+current_state.game0exit 0 0 1 0 0 0 0 0 0 1 
+current_state.game1enter 0 1 0 0 0 0 0 0 0 1 
+current_state.game1exit 1 0 0 0 0 0 0 0 0 1 
+
+State Machine - |menu|movement:u2|current_state
+Name current_state.loc11_loc10 current_state.loc10_loc11 current_state.loc01_loc10 current_state.loc10_loc01 current_state.loc11 current_state.loc01 current_state.loc10 
+current_state.loc10 0 0 0 0 0 0 0 
+current_state.loc01 0 0 0 0 0 1 1 
+current_state.loc11 0 0 0 0 1 0 1 
+current_state.loc10_loc01 0 0 0 1 0 0 1 
+current_state.loc01_loc10 0 0 1 0 0 0 1 
+current_state.loc10_loc11 0 1 0 0 0 0 1 
+current_state.loc11_loc10 1 0 0 0 0 0 1 

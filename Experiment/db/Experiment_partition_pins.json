@@ -1,0 +1,105 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "onumber0[0]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber0[1]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber0[2]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber0[3]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber2[0]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber2[1]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber2[2]",
+					"strict" : false
+				},
+				{
+					"name" : "onumber2[3]",
+					"strict" : false
+				},
+				{
+					"name" : "iclock",
+					"strict" : false
+				},
+				{
+					"name" : "ireset",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[9]",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[0]",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[1]",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[2]",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[3]",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[4]",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[5]",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[6]",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[7]",
+					"strict" : false
+				},
+				{
+					"name" : "iscore[8]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

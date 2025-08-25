@@ -1,0 +1,162 @@
+module movement(iclock, ireset, igameon, igameselect, oposition);
+
+    input iclock; // clock
+    input ireset; // reset
+    input igameon; // in game/menu
+    input igameselect; // which game
+
+    output [1:0]oposition; // position of player
+
+    reg [3:0] current_state, next_state; 
+
+    localparam loc10 = 1'd0,
+               loc01 = 1'd1,
+               loc11 = 1'd2,
+               loc10_loc01 = 1'd3,
+               loc01_loc10 = 1'd4,
+               loc10_loc11 = 1'd5,
+               loc11_loc10 = 1'd6;
+
+    
+    always@(*)
+    if (igameon == 1 && igameselect == 0)
+    begin: state_table
+        oposition = 2'b00;
+        case (current_state)
+            loc10: begin
+                oposition = 2'b10;
+                if () //up
+                    next_state = loc10_loc01;
+                    else if () //down
+                    next_state = loc10_loc11;
+                    else
+                    next_state = loc10;
+            end
+
+            loc01: begin
+                oposition = 2'b01;
+                if () //down
+                    next_state = loc01_loc10;
+                    else
+                    next_state = loc01;
+            end
+
+            loc11: begin
+                oposition = 2'b11;
+                if () //up
+                    next_state = loc11_loc10;
+                    else
+                    next_state = loc11;
+            end
+
+            loc10_loc01: begin
+                oposition = 2'b10;
+                if () //release up
+                    next_state = loc01;
+                    else
+                    next_state = loc10_loc01;
+            end
+
+            loc10_loc11: begin
+                oposition = 2'b10;
+                if () //release down
+                    next_state = loc11
+                    else
+                    next_state = loc10_loc11;
+            end
+
+            loc01_loc10: begin
+                oposition = 2'b01;
+                if () //release down
+                    next_state = loc10
+                    else
+                    next_state = loc01_loc10;
+            end
+
+            loc11_loc10: begin
+                oposition = 2'b11;
+                if () //release up
+                    next_state = loc10;
+                    else
+                    next_state = loc11_loc10;
+            end
+
+            default: next_state = loc10;
+        endcase
+    end
+
+    if (igameon == 1 && igameselect == 1)
+    begin: state_table
+        oposition = 2'b00;
+        case (current_state)
+            loc10: begin
+                oposition = 2'b10;
+                if () //left
+                    next_state = loc10_loc01;
+                    else if () //right
+                    next_state = loc10_loc11;
+                    else
+                    next_state = loc10;
+            end
+
+            loc01: begin
+                oposition = 2'b01;
+                if () //right
+                    next_state = loc01_loc10;
+                    else
+                    next_state = loc01;
+            end
+
+            loc11: begin
+                oposition = 2'b11;
+                if () //left
+                    next_state = loc11_loc10;
+                    else
+                    next_state = loc11;
+            end
+
+            loc10_loc01: begin
+                oposition = 2'b10;
+                if () //release left
+                    next_state = loc01;
+                    else
+                    next_state = loc10_loc01;
+            end
+
+            loc10_loc11: begin
+                oposition = 2'b10;
+                if () //release right
+                    next_state = loc11
+                    else
+                    next_state = loc10_loc11;
+            end
+
+            loc01_loc10: begin
+                oposition = 2'b01;
+                if () //release right
+                    next_state = loc10
+                    else
+                    next_state = loc01_loc10;
+            end
+
+            loc11_loc10: begin
+                oposition = 2'b11;
+                if () //release left
+                    next_state = loc10;
+                    else
+                    next_state = loc11_loc10;
+            end
+
+            default: next_state = loc10;
+        endcase
+    end
+
+    always@(posedge iclock)
+    begin
+        if(ireset) 
+            current_state <= loc10;
+        else
+            current_state <= next_state;
+    end
+
+endmodule
